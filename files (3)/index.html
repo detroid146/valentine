@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Penguin Quest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Confetti Container -->
+    <div id="confetti"></div>
+
+    <!-- Audio Elements -->
+    <audio id="bgMusic" loop>
+        <source src="assets/bg-music.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="yaySound">
+        <source src="assets/yay.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="finalSong" loop>
+        <source src="assets/final.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Mute Button (Top Right Corner) -->
+    <button id="muteBtn" class="mute-btn">🔊</button>
+
+    <!-- SCREEN 1: INTRO SCREEN -->
+    <div id="introScreen" class="screen active">
+        <div class="screen-card">
+            <div class="penguin-container">
+                <!-- INTRO SCREEN PENGUIN IMAGE -->
+                <img src="assets/img/wave.png" alt="Penguin" class="penguin-img">
+            </div>
+            
+            <div id="dialogueBubble" class="dialogue-bubble">
+                <p id="dialogueText"></p>
+            </div>
+            
+            <button id="playNowBtn" class="play-now-btn hidden">PLAY NOW!</button>
+        </div>
+    </div>
+
+    <!-- SCREEN 2: QUEST BOARD -->
+    <div id="questScreen" class="screen">
+        <div class="screen-card">
+            <div class="quest-header">
+                <div class="penguin-small-container">
+                    <!-- QUEST BOARD PENGUIN IMAGE -->
+                    <img src="assets/img/penguin.png" alt="Penguin" class="penguin-small">
+                </div>
+                <div class="name-label"> PENGU MUTHILAL</div>
+               <div class="dialogue-small" id="questDialogue">
+                    <p>YOU GO GIRLL !!</p>
+                </div>
+            </div>
+            
+            <div class="quests-container">
+                <div class="quests-header">
+                    <div class="quests-title">COMPLETE ALL QUESTS FOR A SURPRISE</div>
+                </div>
+                
+                <div id="questList" class="quest-list">
+                    <!-- Quests injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 3: MAP SCREEN -->
+    <div id="mapScreen" class="screen">
+        <div class="map-screen-card">
+            <div class="map-header">
+                <div class="map-dialogue-bubble">
+                    <p id="mapDialogue">Go to this location!</p>
+                </div>
+            </div>
+            
+            <div class="penguin-map-container">
+                <!-- MAP SCREEN PENGUIN IMAGE -->
+                <img src="assets/img/penguin.png" alt="Penguin" class="penguin-map">
+            </div>
+            
+            <div class="google-maps-box">
+                <div class="maps-label">*GOOGLE MAPS*</div>
+                <iframe id="mapIframe" class="map-iframe" frameborder="0" allowfullscreen></iframe>
+            </div>
+            
+            <div class="map-buttons">
+                <button id="openMapBtn" class="map-btn open-btn">OPEN MAP</button>
+                <button id="closeMapBtn" class="map-btn close-btn">CLOSE</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 4: COMPLETION SCREEN -->
+    <div id="completionScreen" class="screen">
+        <div class="screen-card">
+            <div class="quest-header">
+                <div class="penguin-small-container">
+                    <!-- COMPLETION SCREEN PENGUIN IMAGE -->
+                    <img src="assets/img/dance.png" alt="Penguin" class="penguin-small">
+                </div>
+                <div class="name-label">PENGU MUTHILAL</div>
+                <div class="dialogue-small completion-dialogue" id="completionDialogue">
+                    GOOD JOB YOU JUST COMPLETED A TASK
+                </div>
+            </div>
+            
+            <div class="quests-container">
+                <div class="quests-header">
+                    <div class="badge-icon">🏆</div>
+                    <div class="quests-title">DAILY QUESTS</div>
+                    <div class="quests-subtitle">COMPLETE ALL QUESTS</div>
+                </div>
+                
+                <div id="completionQuestList" class="quest-list">
+                    <!-- Quests injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 5: FINAL SCREEN -->
+    <div id="finalScreen" class="screen">
+        <div class="screen-card final-card">
+            <div class="final-name">PENGU MUTHILAL</div>
+            
+            <div class="penguin-final-container">
+                <!-- FINAL SCREEN PENGUIN IMAGE -->
+                <img src="assets/img/last_penguin.png" alt="Penguin" class="penguin-final">
+    
+            </div>
+            
+            <div id="finalDialogueBubble" class="final-dialogue">
+                <p id="finalDialogueText"></p>
+            </div>
+            
+            <div class="tap-to-skip">Tap to skip msgs</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
